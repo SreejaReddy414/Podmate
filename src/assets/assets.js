@@ -22,6 +22,7 @@ import arrow_right from "./right_arrow.png";
 import arrow_left from "./left_arrow.png";
 import spotify_logo from "./spotify_logo.png";
 import clock_icon from "./clock_icon.png";
+import upload_icon from "./upload.png";
 import img1 from "./img1.jpg";
 import img2 from "./img2.jpg";
 import img3 from "./img3.jpg";
@@ -67,9 +68,10 @@ export const assets = {
   arrow_right,
   spotify_logo,
   clock_icon,
+  upload_icon,
 };
 
-export const albumsData = [
+export const usersData = [
   {
     id: 0,
     name: "Top 50 Global",
